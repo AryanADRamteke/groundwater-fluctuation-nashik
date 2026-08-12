@@ -26,5 +26,13 @@ using spatial interpolation, and visualize results in QGIS.
 - `outputs/interpolated_surface.png` — interpolated fluctuation surface
 - `outputs/nashik_gw_map.png` — final QGIS map with basemap
 
+## Visualizations
+
+![Station Fluctuation Map](outputs/station_fluctuation_map.png)
+
+![Interpolated Surface](outputs/interpolated_surface.png)
+
+![Final QGIS Map](outputs/nashik_gw_map.png)
+
 ## Tools
 Python (pandas, scipy, matplotlib), QGIS
