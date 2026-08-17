@@ -1,4 +1,4 @@
-# Groundwater Level Fluctuation Analysis — Nashik District, Maharashtra
+# Groundwater Level Fluctuation Analysis - Nashik District, Maharashtra
 
 ## Objective
 Analyze pre-monsoon vs post-monsoon groundwater level fluctuation across 
